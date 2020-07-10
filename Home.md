@@ -3,7 +3,7 @@
 Add a new account in Pidgin (or change your existing XMPP account) to 'Hangouts' in the dropdown box.  The first time you connect your web browser should automatically open and ask you to authenticate with Google.  It will then provide you a code that you need to copy-paste into the popup.
 
 ## Bitlbee Instructions
-See the [Bitlbee FAQ](Bitlbee_FAQ) for more details
+See the [Bitlbee FAQ](Bitlbee-FAQ) for more details
 
 
 # FAQ
